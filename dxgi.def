@@ -1,0 +1,21 @@
+LIBRARY dxgi
+EXPORTS
+    ApplyCompatResolutionQuirks="C:\Windows\System32\dxgi.ApplyCompatResolutionQuirks" @1
+    CompatString="C:\Windows\System32\dxgi.CompatString" @2
+    CompatValue="C:\Windows\System32\dxgi.CompatValue" @3
+    CreateDXGIFactory=Hook_CreateDXGIFactory @4
+    CreateDXGIFactory1=Hook_CreateDXGIFactory1 @5
+    CreateDXGIFactory2=Hook_CreateDXGIFactory2 @6
+    DXGID3D10CreateDevice="C:\Windows\System32\dxgi.DXGID3D10CreateDevice" @7
+    DXGID3D10CreateLayeredDevice="C:\Windows\System32\dxgi.DXGID3D10CreateLayeredDevice" @8
+    DXGID3D10GetLayeredDeviceSize="C:\Windows\System32\dxgi.DXGID3D10GetLayeredDeviceSize" @9
+    DXGID3D10RegisterLayers="C:\Windows\System32\dxgi.DXGID3D10RegisterLayers" @10
+    DXGIDeclareAdapterRemovalSupport="C:\Windows\System32\dxgi.DXGIDeclareAdapterRemovalSupport" @11
+    DXGIDumpJournal="C:\Windows\System32\dxgi.DXGIDumpJournal" @12
+    DXGIGetDebugInterface1="C:\Windows\System32\dxgi.DXGIGetDebugInterface1" @13
+    DXGIReportAdapterConfiguration="C:\Windows\System32\dxgi.DXGIReportAdapterConfiguration" @14
+    PIXBeginCapture="C:\Windows\System32\dxgi.PIXBeginCapture" @15
+    PIXEndCapture="C:\Windows\System32\dxgi.PIXEndCapture" @16
+    PIXGetCaptureState="C:\Windows\System32\dxgi.PIXGetCaptureState" @17
+    SetAppCompatStringPointer="C:\Windows\System32\dxgi.SetAppCompatStringPointer" @18
+    UpdateHMDEmulationStatus="C:\Windows\System32\dxgi.UpdateHMDEmulationStatus" @19
