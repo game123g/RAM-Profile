@@ -62,7 +62,7 @@ Reported_RAM_MB=16384
 
 ---
 
-## Building from Source (Arch Linux / MinGW-w64)
+## Building from Source (Arch Linux and MinGW-w64)
 
 ### 1. Install Dependency
 ```bash
