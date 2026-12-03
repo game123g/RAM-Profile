@@ -8,7 +8,7 @@ A lightweight pair of 64-bit DLL wrappers (`dxgi.dll` and `version.dll`) that se
 
 ## Installation
 
-1. Place `dxgi.dll`, `dxgi.ini`, `version.dll`, and `version.ini` into your target application's root directory (in the same folder as the main executable).
+1. Place `dxgi.dll`, `dxgi.ini`, `version.dll`, and `version.ini` into your target application's root directory (in the same folder as the main application file).
 
 ### Linux (Wine and Proton)
 Set Wine or Proton to load the local `dxgi.dll` and `version.dll` wrappers before falling back to the built-in libraries:
@@ -57,7 +57,7 @@ Reported_RAM_MB=16384
    * Grants write access to the COM virtual method table (vtable) slots for `IDXGIAdapter::GetDesc` (index `8`), `IDXGIAdapter1::GetDesc1` (index `10`), and `IDXGIAdapter3::QueryVideoMemoryInfo` (index `14`) to enforce the minimum `Reported_VRAM_MB` value.
 
 2. **System Memory Reporting (`version.dll`)**
-   * Parses the main executable's Import Address Table (IAT) at startup and redirects `kernel32.dll` imports for `GetPhysicallyInstalledSystemMemory`, `GlobalMemoryStatusEx`, and `GetProcAddress`.
+   * Parses the main application file's Import Address Table (IAT) at startup and redirects `kernel32.dll` imports for `GetPhysicallyInstalledSystemMemory`, `GlobalMemoryStatusEx`, and `GetProcAddress`.
    * Intercepts dynamic lookups through `GetProcAddress` so runtime-resolved memory queries also receive the minimum `Reported_RAM_MB` value.
 
 ---
