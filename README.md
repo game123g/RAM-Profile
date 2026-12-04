@@ -8,7 +8,7 @@ This project was made with assistance from Google Gemini.
 
 ## Installation
 
-1. Place `dxgi.dll`, `dxgi.ini`, `version.dll`, and `version.ini` into your target application's root directory (in the same folder as the main application file).
+Place `dxgi.dll`, `dxgi.ini`, `version.dll`, and `version.ini` into your target application's root directory (in the same folder as the main application file).
 
 ### Linux (Wine and Proton)
 Set Wine or Proton to load the local `dxgi.dll` and `version.dll` wrappers before falling back to the built-in libraries:
